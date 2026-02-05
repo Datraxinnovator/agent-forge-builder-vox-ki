@@ -1,4 +1,5 @@
-{
+{// wrangler.jsonc
+"name": "agent-forge-builder",
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "agent-forge-builder-vox-ki",
 	"main": "worker/index.ts",
